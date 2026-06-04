@@ -1,0 +1,3 @@
+"name","type","length","leftDigits","rightDigits"
+"Codigo","INTEGER","2","2","0"
+"UF","STRING","2","0","0"

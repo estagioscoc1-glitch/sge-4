@@ -1,0 +1,8 @@
+"name","type","length","leftDigits","rightDigits"
+"user","INTEGER","3","3","0"
+"data","STRING","19","0","0"
+"opcao","INTEGER","1","1","0"
+"register","STRING","30","0","0"
+"opcao2","STRING","19","0","0"
+"ip","STRING","15","0","0"
+"maq","STRING","15","0","0"
